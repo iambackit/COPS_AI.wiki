@@ -1,6 +1,6 @@
 # The basics
 ## Checkpoints
-After opening the appropriate file, you will see 4 objects in the hierarchy. The **scene** object contains the camera, the map, the colliders, the initialization points of the police cars and a ScoreSystem object. The **ScoreSystem** has multiple children whose **Sprite Renderer** feature is **turned off**. If you **turn on**, you will see some white lines appearing in the map. These are the **checkpoints**.
+After opening the **SampleScene.unity** file, you will see 4 objects in the hierarchy. The **scene** object contains the camera, the map, the colliders, the initialization points of the police cars and a ScoreSystem object. The **ScoreSystem** has multiple children whose **Sprite Renderer** feature is **turned off**. If you **turn on**, you will see some white lines appearing in the map. These are the **checkpoints**.
 ## The task of the cars
 **The task of the cars is to pass as many checkpoints as possible**. The more they go through, the more score they acquire. After each car finishes the round, a score is calculated for them. Those who have more scores will have a better chance of getting into the next generation.
 ## How the cars work
